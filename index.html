@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="SportsGear - Best sports equipment, shoes, clothes, accessories with fast delivery and high quality products.">
+    <meta name="keywords" content="sports, football, gym, shoes, fitness, training, clothes">
+    <meta name="author" content="SportsGear">
+    <title>SportsGear | Home</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css" rel="stylesheet">
+</head>
+<body>
+    <div class="med">
+        <header class="navbar">
+            <div class="logo">SportsGear</div>
+            <div class="nav-links">
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#collections">Categories</a></li>
+                    <li><a href="#about">Why Us</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="menu">☰</div>
+        </header>
+        <section class="hero">
+            <div class="hero-content animate">
+                <h1 >Welcome to our <span>Sports Gear Store!</span></h1>
+                <p>Your destination for quality, performance and comfort in sports equipment.</p>
+
+                <div class="hero-buttons">
+                    <a href="#collections" class="btn primary">Explore Collection →</a>
+                    <a href="#about" class="btn secondary">Learn More</a>
+                </div>
+            </div>
+        </section>
+    </div>
+    <!-- Collections -->
+    <section id="collections" class="collections">
+        <h2 class="animate">Our Collections</h2>
+        <p class="section-desc animate">A complete selection of football gear, gym equipment and sportswear.</p>
+
+        <div class="cards">
+            <div class="card animate">
+                <img src="braden-hopkins-TyYrU7oRz7s-unsplash.jpg" alt="">
+                <h3>Football Crampons</h3>
+            </div>
+
+            <div class="card animate">
+                <img src="carl-barcelo-jpI3RxP-c7E-unsplash.jpg" alt="">
+                <h3>Sports Shoes</h3>
+            </div>
+
+            <div class="card animate">
+                <img src="zakaria-issaad-kSuZZixk660-unsplash.jpg" alt="">
+                <h3>Training Clothes</h3>
+            </div>
+
+            <div class="card animate">
+                <img src="i-yunmai-_-DOhLYdUFM-unsplash.jpg" alt="">
+                <h3>Workout Equipment</h3>
+            </div>
+            <div class="card animate">
+                <img src="renaldo-matamoro-cBbW73j83ys-unsplash.jpg" alt="">
+                <h3> un kettlebell et haltères</h3>
+            </div>
+        </div>
+    </section>
+    <section id="about" class="why">
+        <h2 class="animate11">Why Choose Us?</h2>
+        <p class="section-desc animate11">Because we focus on what really matters for athletes.</p>
+
+        <div class="why-grid">
+            <div class="why-box animate">
+                <img src="Capture d'écran 2025-11-24 205600.png" alt=""height="50px" width="60px">
+                <h3>High Quality</h3>
+                <p>Premium and durable materials.</p>
+            </div>
+
+            <div class="why-box animate">
+                <img src="Capture d'écran 2025-11-24 205628.png" alt=""height="50px" width="60px">
+                <h3>Performance</h3>
+                <p>Designed to boost athletic performance.</p>
+            </div>
+
+            <div class="why-box animate">
+                <img src="Capture d'écran 2025-11-24 205638.png" alt=""height="50px" width="70px">
+                <h3>Comfort</h3>
+                <p>Ergonomic and adapted for long use.</p>
+            </div>
+
+            <div class="why-box animate">
+                <img src="Capture d'écran 2025-11-24 205646.png" alt=""height="50px" width="70px">
+                <h3>Fast Delivery</h3>
+                <p>Fast and safe shipping.</p>
+            </div>
+        </div>
+
+    </section>
+    <footer id="contact">
+        <div class="footer-content">
+            <h3>SportsGear</h3>
+            <p>All your sports needs in one place.</p>
+        </div>
+    </footer>
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+    const navMenu = document.querySelector(".menu");
+    const navlinks = document.querySelector(".nav-links"); 
+
+    if (navMenu && navlinks) {
+        navMenu.addEventListener("click", () => {
+            navlinks.classList.toggle("nav-links-active");
+        });
+
+        const links = navlinks.querySelectorAll("a");
+        links.forEach(link => {
+            link.addEventListener("click", () => {
+                navlinks.classList.remove("nav-links-active");
+            });
+        });
+
+    } else {
+        console.error("Éléments non trouvés : .menu ou .nav-links");
+    }
+});
+</script>
+
+</body>
+</html>
